@@ -10,7 +10,9 @@
     "files": [
         "README.md",
         "main.ts",
-        "_locales/zh-CN/pxt-dronebit-strings.json"
+        "_locales/zh-CN/pxt-dronebit-strings.json",
+        "_locales/sk/pxt-dronebit-strings.json",
+        "_locales/sk/pxt-dronebit-jsdoc-strings.json"
     ],
     "testFiles": [
         "test.ts"
