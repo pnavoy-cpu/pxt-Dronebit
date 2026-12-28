@@ -1,9 +1,9 @@
 {
-  "Drones": "Functions to UVA by ELECFREAKS Co.,Ltd.",
-  "Drones.Basic_action": "Shows a rainbow pattern on all LEDs.",
-  "Drones.Get_Sensor": "Shows a rainbow pattern on all LEDs.",
-  "Drones.Move_action": "Shows a rainbow pattern on all LEDs.",
-  "Drones.UAV_speed": "Shows a rainbow pattern on all LEDs.",
-  "Drones.Urgent_action": "Shows a rainbow pattern on all LEDs.",
-  "Drones.initModule": "Shows a rainbow pattern on all LEDs."
+  "Drones": "Funkcie na ovládanie dronu Drone:bit od spoločnosti ELECFREAKS.",
+  "Drones.Basic_action": "Vykoná základnú akciu dronu – vzlietnutie alebo pristátie.",
+  "Drones.Get_Sensor": "Vráti hodnotu zvoleného senzora dronu, napríklad napätie batérie alebo výšku.",
+  "Drones.Move_action": "Presunie dron zvoleným smerom o zadanú vzdialenosť v centimetroch.",
+  "Drones.UAV_speed": "Nastaví výkon motorov dronu v rozsahu 0 až 100 %.",
+  "Drones.Urgent_action": "Vykoná núdzové zastavenie. Pozor: vrtule sa zabrzdia a dron môže spadnúť.",
+  "Drones.initModule": "Inicializuje dron vo zvolenom režime – hlavnom alebo diaľkovom ovládaní."
 }
